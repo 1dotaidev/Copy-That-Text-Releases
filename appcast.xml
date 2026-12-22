@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Copy That Text</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Tue, 22 Dec 2026 13:41:21 +0530</pubDate>
+            <link>https://1dot.ai/copy-that-text</link>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first release of Copy That Text: copy text from anything on your screen.
+
+- Capture text from videos, images, PDFs, presentations and apps
+- Tables, code mode, QR codes and 29 languages
+- Translation, text to speech and searchable history
+- Text recognition runs entirely on your Mac
+- Free for 14 days with every feature
+
+Requires macOS 14 Sonoma or later, on Apple silicon or Intel.
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/Copy-That-Text-Releases/releases/download/v1.0.0/CopyThatText.dmg" length="5569963" type="application/octet-stream" sparkle:edSignature="kyJ3x2xp4yPgOFKFR8jdHMyM4yxndS0askOOfFNJYSZ6mE9e8x6woWv0raoKVxxGTsc9l6450AD64G/bo3JFAA=="/>
+        </item>
+    </channel>
+</rss>
