@@ -3,6 +3,23 @@
     <channel>
         <title>Copy That Text</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Thu, 24 Dec 2026 21:50:19 +0530</pubDate>
+            <link>https://1dot.ai/copy-that-text</link>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Copy That Text now speaks your language.
+
+- The app is available in 26 more languages, from Arabic to Vietnamese
+- It follows your Mac's language automatically
+- Prefer another one? Choose it under App language in Settings > General
+- Windows are laid out right to left in Arabic
+- Captures are translated into your Mac's language unless you pick another
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/Copy-That-Text-Releases/releases/download/v1.2.0/CopyThatText.dmg" length="6466433" type="application/octet-stream" sparkle:edSignature="Vd9jFwrlFMdhe4iiaXn16uS994czHbES3VBloh8LkC5O2UuWrlEmSKpsXEYWdfojSbrpJtowOUjCsdr1ZgNfDQ=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Thu, 24 Dec 2026 12:32:14 +0530</pubDate>
             <link>https://1dot.ai/copy-that-text</link>
