@@ -3,6 +3,28 @@
     <channel>
         <title>Copy That Text</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Thu, 24 Dec 2026 12:32:14 +0530</pubDate>
+            <link>https://1dot.ai/copy-that-text</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Better reading, and a welcome guide that lets you try it.
+
+- More accurate text, especially small, soft and very short text
+- Learn by doing: practice on a slide and a YouTube video in the new welcome guide
+- Results and history are now in one window
+- Captures stay fast when your disk is nearly full
+- Choose the language captures are translated into, in Settings
+- Reads vertical Chinese, Japanese and Korean
+- Better Arabic, Thai, Korean, Chinese and Japanese, with words in the right order
+- Capture Again starts a new capture when there is nothing to repeat
+
+Open Settings and choose Show Welcome Guide to see what's new.
+]]></description>
+            <enclosure url="https://github.com/1dotaidev/Copy-That-Text-Releases/releases/download/v1.1.0/CopyThatText.dmg" length="6052788" type="application/octet-stream" sparkle:edSignature="ogRi8RzipdGi3jXL8gLxJiUR0hpgUoMGg3ExC7TZc+1hccDI6BNwq6q9MrARJ+rWn2y5lEqYXEz77YSiUZ6BBg=="/>
+        </item>
+        <item>
             <title>1.0.0</title>
             <pubDate>Tue, 22 Dec 2026 13:41:21 +0530</pubDate>
             <link>https://1dot.ai/copy-that-text</link>
